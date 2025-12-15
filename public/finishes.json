@@ -1,0 +1,13 @@
+{
+  "exterior": [
+    { "id": "metal", "name": "Metal Siding", "image": "/finishes/exterior/metal.png" },
+    { "id": "stucco", "name": "Stucco", "image": "/finishes/exterior/stucco.png" },
+    { "id": "brick", "name": "Brick", "image": "/finishes/exterior/brick.png" }
+  ],
+  "interior": [
+    { "id": "sand_lvp", "name": "Sand Cabinets + LVP", "image": "/finishes/interior/sand_lvp.png" },
+    { "id": "white_tile", "name": "White Cabinets + Tile", "image": "/finishes/interior/white_tile.png" },
+    { "id": "gray_carpet", "name": "Gray Cabinets + Carpet", "image": "/finishes/interior/gray_carpet.png" }
+  ],
+  "note": "Roof is always metal (fixed)."
+}

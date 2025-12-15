@@ -1,0 +1,100 @@
+{
+  "layouts": [
+    {
+      "id": "studio",
+      "name": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "bonuses": [],
+      "file": "STUDIO.svg"
+    },
+    {
+      "id": "studio_plus",
+      "name": "Studio+",
+      "beds": 0,
+      "baths": 1,
+      "bonuses": [],
+      "file": "STUDIO+.svg"
+    },
+    {
+      "id": "base",
+      "name": "Base",
+      "beds": 1,
+      "baths": 1,
+      "bonuses": [],
+      "file": "BASE.svg"
+    },
+    {
+      "id": "base_wide_living",
+      "name": "Base + Wide Living Room",
+      "beds": 1,
+      "baths": 1,
+      "bonuses": ["Wider living room"],
+      "file": "BASE_+_WIDE_LIVING_ROOM.svg"
+    },
+    {
+      "id": "base_bigger_kitchen_half_bath",
+      "name": "Base + Bigger Kitchen + 0.5 Bath",
+      "beds": 1,
+      "baths": 2,
+      "bonuses": ["Larger kitchen", "Half bath"],
+      "file": "BASE_+_BIGGER_KITCHEN_+_0.5_BATH.svg"
+    },
+    {
+      "id": "base_2bed_1bath_carport",
+      "name": "2 Bed / 1 Bath — Carport Bonus",
+      "beds": 2,
+      "baths": 1,
+      "bonuses": ["Carport included"],
+      "file": "BASE_+_1_BED_+_CARPORT.svg"
+    },
+    {
+      "id": "base_2bed_2bath_carport",
+      "name": "2 Bed / 2 Bath — Carport Bonus",
+      "beds": 2,
+      "baths": 2,
+      "bonuses": ["Carport included"],
+      "file": "BASE_+_1_BED_1BATH_+_CARPORT.svg"
+    },
+    {
+      "id": "base_2bed_2bath_long",
+      "name": "2 Bed / 2 Bath — Long",
+      "beds": 2,
+      "baths": 2,
+      "bonuses": ["Long plan"],
+      "file": "BASE_+_1_BED_1BATH_LONG.svg"
+    },
+    {
+      "id": "base_2bed_2bath_duo_patio_wide",
+      "name": "2 Bed / 2 Bath — Duo Patio Wide",
+      "beds": 2,
+      "baths": 2,
+      "bonuses": ["Duo patio", "Wide"],
+      "file": "BASE_+_1_BED_BATH_+_DUO_PATIO_WIDE.svg"
+    },
+    {
+      "id": "base_3bed_2bath",
+      "name": "3 Bed / 2 Bath",
+      "beds": 3,
+      "baths": 2,
+      "bonuses": [],
+      "file": "BASE_+_2_BED_1_BATH.svg"
+    },
+    {
+      "id": "base_3bed_2bath_wider",
+      "name": "3 Bed / 2 Bath — Wide",
+      "beds": 3,
+      "baths": 2,
+      "bonuses": ["Wider bedrooms"],
+      "file": "BASE_+_2_BED_1_BATH_WIDER.svg"
+    },
+    {
+      "id": "base_3bed_2bath_mirrored",
+      "name": "3 Bed / 2 Bath — Mirrored",
+      "beds": 3,
+      "baths": 2,
+      "bonuses": ["Mirrored footprint"],
+      "file": "BASE_+_2_BED_MIRRORED.svg"
+    }
+  ]
+}
